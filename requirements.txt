@@ -3,3 +3,4 @@ crewai-tools>=0.38.0
 firecrawl-py>=1.4.0
 python-dotenv>=1.0.1
 rich>=13.9.4
+mcp>=1.0.0
